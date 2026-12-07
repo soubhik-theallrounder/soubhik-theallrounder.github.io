@@ -14,7 +14,7 @@
 <circle cx="560" cy="96" r="4" fill-opacity=".7"/><circle cx="720" cy="40" r="3" fill-opacity=".5"/><circle cx="860" cy="104" r="4.5" fill-opacity=".7"/>
 <circle cx="1010" cy="58" r="3" fill-opacity=".5"/><circle cx="1110" cy="120" r="4" fill-opacity=".6"/>
 </g>
-<g stroke="#fff" stroke-opacity=".3" stroke-width="1">
+<g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1">
 <path d="M170 62L290 118L410 48L560 96L720 40L860 104L1010 58L1110 120"/>
 </g>
 </svg>
