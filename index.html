@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Soubhik Das — AI, product and engineering</title>
-<meta name="description" content="Soubhik Das: software and robotics engineer turned startup co-founder. AI validation pipelines, LLM evaluation, 0-to-1 product delivery. Pune, India.">
+<meta name="description" content="Soubhik Das: senior product leader and technologist from Pune, India. AI, LLM evaluation, 0-to-1 product delivery.">
 <style>
 :root{--bg:#fafaf8;--fg:#1c1c1a;--mut:#5f5e5a;--acc:#1d5fd1;--card:#fff;--line:#e4e2dc}
 @media(prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ecebe6;--mut:#a3a29b;--acc:#7aa7ff;--card:#1f1f1e;--line:#33332f}}
@@ -22,13 +22,23 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
 ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.85rem;margin:3px 4px 0 0;color:var(--mut)}
+.banner{display:block;width:100%;height:120px;object-fit:cover;border-radius:14px;margin:0 0 26px}
+.hero{display:flex;align-items:center;gap:22px;margin:0 0 14px}
+.hero img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:center 20%;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line);flex:none}
+h2 img{width:20px;height:20px;vertical-align:-4px;margin-right:8px}
 footer{margin-top:50px;color:var(--mut);font-size:.88rem}
 </style>
 </head>
 <body>
 <main>
-  <h1>Soubhik Das</h1>
-  <p class="sub">Senior product leader and technologist from Pune, India.</p>
+  <img class="banner" src="banner.svg" alt="">
+  <div class="hero">
+    <img src="profile.jpg" alt="Soubhik Das">
+    <div>
+      <h1>Soubhik Das</h1>
+      <p class="sub" style="margin:0">Senior product leader and technologist from Pune, India.</p>
+    </div>
+  </div>
   <p>I build AI validation pipelines and evaluate LLMs, and I like working directly with customers to scope, build and ship AI solutions. Previously co-founder and COO at Manastik, where I designed AI validation and benchmarking pipelines.</p>
   <div class="row">
     <a href="mailto:soubhik11das@gmail.com">soubhik11das@gmail.com</a>
@@ -65,17 +75,21 @@ footer{margin-top:50px;color:var(--mut);font-size:.88rem}
     </ul>
   </div>
 
-  <h2>Selected open-source work</h2>
+  <h2><img src="icon-code.svg" alt="">Selected open-source work</h2>
   <div class="grid">
     <a class="card" href="https://github.com/soubhik-theallrounder/resilience-kit"><h3>resilience-kit</h3><p class="meta">Python</p>A small Python helper for calling flaky APIs and models: retries failed calls and keeps you under rate limits. No dependencies.</a>
     <a class="card" href="https://github.com/soubhik-theallrounder/caregiver-log-insights"><h3>caregiver-log-insights</h3><p class="meta">Healthcare · Python</p>Flags shifts in sleep, agitation and meals from daily care logs. Synthetic data, screening aid only.</a>
     <a class="card" href="https://github.com/soubhik-theallrounder/portfolio-risk-toolkit"><h3>portfolio-risk-toolkit</h3><p class="meta">Finance · Python</p>Historical VaR/CVaR, drawdown and Sharpe, with honest notes on their limits.</a>
+    <a class="card" href="https://github.com/soubhik-theallrounder/emi-loan-planner"><h3>emi-loan-planner</h3><p class="meta">Finance · Python</p>Works out loan EMIs and shows how much interest and time a prepayment really saves.</a>
+    <a class="card" href="https://github.com/soubhik-theallrounder/sip-goal-planner"><h3>sip-goal-planner</h3><p class="meta">Finance · Python</p>Plans a monthly SIP towards a goal and shows the range of outcomes, not just one number.</a>
+    <a class="card" href="https://github.com/soubhik-theallrounder/rag-retrieval-eval"><h3>rag-retrieval-eval</h3><p class="meta">AI · RAG · Python</p>Checks whether a RAG setup retrieves the right passage: search, chunking and retrieval scores.</a>
+    <a class="card" href="https://github.com/soubhik-theallrounder/agent-loop-lab"><h3>agent-loop-lab</h3><p class="meta">AI · Agents · Python</p>A tiny agent loop that handles tool errors, step limits and repeated calls, easy to test.</a>
     <a class="card" href="https://github.com/soubhik-theallrounder/clinical-risk-auditor"><h3>clinical-risk-auditor</h3><p class="meta">Evaluation · HTML</p>Audits a clinical risk model under dataset shift: AUROC, calibration, subgroups, net benefit.</a>
     <a class="card" href="https://github.com/soubhik-theallrounder/backtest-overfitting-lab"><h3>backtest-overfitting-lab</h3><p class="meta">Evaluation · HTML</p>Deflated Sharpe Ratio and Probability of Backtest Overfitting on simulated data.</a>
     <a class="card" href="https://github.com/soubhik-theallrounder/vlm-robustness-lab"><h3>vlm-robustness-lab</h3><p class="meta">Evaluation · HTML</p>Stress-tests a CLIP model on synthetic scenes with exact ground truth under six perturbations.</a>
   </div>
 
-  <h2>IEEE publications</h2>
+  <h2><img src="icon-paper.svg" alt="">IEEE publications</h2>
   <div class="grid">
     <a class="card" href="https://ieeexplore.ieee.org/document/8300169"><h3>A survey on types of machine learning techniques in intrusion prevention systems</h3><p class="meta">WiSPNET 2017</p>Surveys how machine learning methods can make network intrusion detection and prevention more human-like and effective as traffic and security threats grow.</a>
     <a class="card" href="https://ieeexplore.ieee.org/document/8318748"><h3>Supervised machine learning in intelligent character recognition of handwritten and printed nameplate</h3><p class="meta">ICAC3 2017</p>Uses supervised learning to read handwritten and printed text where ordinary OCR struggles with varied styles and fonts.</a>
@@ -90,7 +104,7 @@ footer{margin-top:50px;color:var(--mut);font-size:.88rem}
     <span class="tag">Fundraising</span><span class="tag">Business strategy</span><span class="tag">Python</span><span class="tag">Artificial intelligence</span><span class="tag">Machine learning</span><span class="tag">Generative AI</span><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Prompt engineering</span><span class="tag">Agentic AI</span><span class="tag">AI workflow automation</span><span class="tag">LLM evaluation and grading</span><span class="tag">Model benchmarking</span><span class="tag">Validation pipelines</span><span class="tag">Edge-case analysis</span><span class="tag">Systems engineering</span><span class="tag">SOP design</span><span class="tag">0-to-1 product scoping</span><span class="tag">Stakeholder management</span><span class="tag">Technical storytelling</span>
   </p>
 
-  <h2>Honors &amp; leadership</h2>
+  <h2><img src="icon-mic.svg" alt="">Honors &amp; leadership</h2>
   <ul>
     <li>3x TEDx speaker: keynotes on technical leadership, decision-making frameworks and scaling innovation. Watch: <a href="https://www.ted.com/talks/soubhik_das_dementia_leveraging_technology">Dementia: leveraging technology (TED)</a> · <a href="https://www.youtube.com/watch?v=YGc4XW-EBzw">Talk 2 (YouTube)</a> · <a href="https://www.youtube.com/watch?v=UXpokaVmnXo">Talk 3 (YouTube)</a>.</li>
     <li>Published author: <a href="https://www.amazon.in/dp/B0H3J169QS"><em>Social Game Theory</em></a> (ebook) and <a href="https://www.amazon.com/dp/B0HHZN5GSS"><em>Speak So They Remember</em></a>, both on Amazon.</li>
