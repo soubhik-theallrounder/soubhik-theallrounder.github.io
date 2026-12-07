@@ -6,10 +6,10 @@
 <title>Soubhik Das — AI, product and engineering</title>
 <meta name="description" content="Soubhik Das: senior product leader and technologist from Pune, India. AI, LLM evaluation, 0-to-1 product delivery.">
 <style>
-:root{--bg:#fafaf8;--fg:#1c1c1a;--mut:#5f5e5a;--acc:#1d5fd1;--card:#fff;--line:#e4e2dc}
-@media(prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ecebe6;--mut:#a3a29b;--acc:#7aa7ff;--card:#1f1f1e;--line:#33332f}}
+:root{--sideL:#eef2fb;--sideR:#f6eefa;--bg:#fafaf8;--fg:#1c1c1a;--mut:#5f5e5a;--acc:#1d5fd1;--card:#fff;--line:#e4e2dc}
+@media(prefers-color-scheme:dark){:root{--sideL:#192033;--sideR:#241a30;--bg:#161615;--fg:#ecebe6;--mut:#a3a29b;--acc:#7aa7ff;--card:#1f1f1e;--line:#33332f}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+body{margin:0;background:linear-gradient(90deg,var(--sideL) 0,var(--bg) 18%,var(--bg) 82%,var(--sideR) 100%);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
 main{max-width:780px;margin:0 auto;padding:56px 22px 80px}
 h1{font-size:2.1rem;margin:0 0 4px}
 h2{font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:44px 0 14px;font-weight:600}
@@ -27,6 +27,7 @@ ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
 .hero img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:center 20%;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line);flex:none}
 h2 img{width:20px;height:20px;vertical-align:-4px;margin-right:8px}
 footer{margin-top:50px;color:var(--mut);font-size:.88rem}
+.req{display:block;margin-top:8px;font-size:.82rem;color:var(--mut)}
 </style>
 </head>
 <body>
@@ -77,27 +78,27 @@ footer{margin-top:50px;color:var(--mut);font-size:.88rem}
 
   <h2><img src="icon-code.svg" alt="">Selected open-source work</h2>
   <div class="grid">
-    <a class="card" href="https://github.com/soubhik-theallrounder/resilience-kit"><h3>resilience-kit</h3><p class="meta">Python</p>A small Python helper for calling flaky APIs and models: retries failed calls and keeps you under rate limits. No dependencies.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/caregiver-log-insights"><h3>caregiver-log-insights</h3><p class="meta">Healthcare · Python</p>Flags shifts in sleep, agitation and meals from daily care logs. Synthetic data, screening aid only.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/portfolio-risk-toolkit"><h3>portfolio-risk-toolkit</h3><p class="meta">Finance · Python</p>Historical VaR/CVaR, drawdown and Sharpe, with honest notes on their limits.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/emi-loan-planner"><h3>emi-loan-planner</h3><p class="meta">Finance · Python</p>Works out loan EMIs and shows how much interest and time a prepayment really saves.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/sip-goal-planner"><h3>sip-goal-planner</h3><p class="meta">Finance · Python</p>Plans a monthly SIP towards a goal and shows the range of outcomes, not just one number.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/rag-retrieval-eval"><h3>rag-retrieval-eval</h3><p class="meta">AI · RAG · Python</p>Checks whether a RAG setup retrieves the right passage: search, chunking and retrieval scores.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/agent-loop-lab"><h3>agent-loop-lab</h3><p class="meta">AI · Agents · Python</p>A tiny agent loop that handles tool errors, step limits and repeated calls, easy to test.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/clinical-risk-auditor"><h3>clinical-risk-auditor</h3><p class="meta">Evaluation · HTML</p>Audits a clinical risk model under dataset shift: AUROC, calibration, subgroups, net benefit.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/backtest-overfitting-lab"><h3>backtest-overfitting-lab</h3><p class="meta">Evaluation · HTML</p>Deflated Sharpe Ratio and Probability of Backtest Overfitting on simulated data.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/vlm-robustness-lab"><h3>vlm-robustness-lab</h3><p class="meta">Evaluation · HTML</p>Stress-tests a CLIP model on synthetic scenes with exact ground truth under six perturbations.</a>
-    <div class="card"><h3>valuation-multiples-lab</h3><p class="meta">Finance · Live app</p>Enter a company's financials and get a value per share from sector multiples and a DCF, with what the market price implies.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/valuation-multiples-lab/">Open live app</a><a href="https://github.com/soubhik-theallrounder/valuation-multiples-lab">Code</a></div></div>
-    <div class="card"><h3>property-investment-analyzer</h3><p class="meta">Real estate · Live app</p>Test a rental property: EMI, yields, cash flow, IRR and how the return changes with price and rent growth.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/property-investment-analyzer/">Open live app</a><a href="https://github.com/soubhik-theallrounder/property-investment-analyzer">Code</a></div></div>
-    <div class="card"><h3>rent-vs-buy-simulator</h3><p class="meta">Real estate · Live app</p>Compares buying a home with renting and investing the difference, year by year, and shows when buying pulls ahead.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/rent-vs-buy-simulator/">Open live app</a><a href="https://github.com/soubhik-theallrounder/rent-vs-buy-simulator">Code</a></div></div>
-    <div class="card"><h3>construction-cost-estimator</h3><p class="meta">Construction · Live app</p>A quick house build budget with cost by trade, material quantities and a rough timeline.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/construction-cost-estimator/">Open live app</a><a href="https://github.com/soubhik-theallrounder/construction-cost-estimator">Code</a></div></div>
-    <div class="card"><h3>economics-toolkit</h3><p class="meta">Economics · Live app</p>Real returns, purchasing power, CAGR, doubling time, PPP exchange rates and catch-up time between economies.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/economics-toolkit/">Open live app</a><a href="https://github.com/soubhik-theallrounder/economics-toolkit">Code</a></div></div>
-    <div class="card"><h3>market-mood-game</h3><p class="meta">Economics · Live game</p>Tracks the mood of the Nifty 50 and Nasdaq from daily closes, with two games: guess the mood and call tomorrow.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/market-mood-game/">Play it live</a><a href="https://github.com/soubhik-theallrounder/market-mood-game">Code</a></div></div>
-    <a class="card" href="https://github.com/soubhik-theallrounder/black-scholes-greeks"><h3>black-scholes-greeks</h3><p class="meta">Finance · Python</p>Option prices, Greeks and implied volatility, checked against numerical derivatives.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/bond-pricing-toolkit"><h3>bond-pricing-toolkit</h3><p class="meta">Finance · Python</p>Bond price, yield, duration and convexity, with the duration plus convexity price estimate.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/rental-yield-screener"><h3>rental-yield-screener</h3><p class="meta">Real estate · Python</p>Ranks rental listings by gross and net yield and price to rent from a simple CSV.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/concrete-quantity-calculator"><h3>concrete-quantity-calculator</h3><p class="meta">Construction · Python</p>Cement, sand and aggregate quantities for nominal mix concrete.</a>
-    <a class="card" href="https://github.com/soubhik-theallrounder/personal-inflation-calculator"><h3>personal-inflation-calculator</h3><p class="meta">Economics · Python</p>Your own inflation rate from what you actually spend on, and whether a raise beats it.</a>
+    <div class="card"><h3>resilience-kit</h3><p class="meta">Python</p>A small Python helper for calling flaky APIs and models: retries failed calls and keeps you under rate limits. No dependencies.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>caregiver-log-insights</h3><p class="meta">Healthcare · Python</p>Flags shifts in sleep, agitation and meals from daily care logs. Synthetic data, screening aid only.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>portfolio-risk-toolkit</h3><p class="meta">Finance · Python</p>Historical VaR/CVaR, drawdown and Sharpe, with honest notes on their limits.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>emi-loan-planner</h3><p class="meta">Finance · Python</p>Works out loan EMIs and shows how much interest and time a prepayment really saves.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>sip-goal-planner</h3><p class="meta">Finance · Python</p>Plans a monthly SIP towards a goal and shows the range of outcomes, not just one number.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>rag-retrieval-eval</h3><p class="meta">AI · RAG · Python</p>Checks whether a RAG setup retrieves the right passage: search, chunking and retrieval scores.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>agent-loop-lab</h3><p class="meta">AI · Agents · Python</p>A tiny agent loop that handles tool errors, step limits and repeated calls, easy to test.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>clinical-risk-auditor</h3><p class="meta">Evaluation · HTML</p>Audits a clinical risk model under dataset shift: AUROC, calibration, subgroups, net benefit.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>backtest-overfitting-lab</h3><p class="meta">Evaluation · HTML</p>Deflated Sharpe Ratio and Probability of Backtest Overfitting on simulated data.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>vlm-robustness-lab</h3><p class="meta">Evaluation · HTML</p>Stress-tests a CLIP model on synthetic scenes with exact ground truth under six perturbations.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>valuation-multiples-lab</h3><p class="meta">Finance · Live app</p>Enter a company's financials and get a value per share from sector multiples and a DCF, with what the market price implies.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/valuation-multiples-lab/">Open live app</a></div></div>
+    <div class="card"><h3>property-investment-analyzer</h3><p class="meta">Real estate · Live app</p>Test a rental property: EMI, yields, cash flow, IRR and how the return changes with price and rent growth.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/property-investment-analyzer/">Open live app</a></div></div>
+    <div class="card"><h3>rent-vs-buy-simulator</h3><p class="meta">Real estate · Live app</p>Compares buying a home with renting and investing the difference, year by year, and shows when buying pulls ahead.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/rent-vs-buy-simulator/">Open live app</a></div></div>
+    <div class="card"><h3>construction-cost-estimator</h3><p class="meta">Construction · Live app</p>A quick house build budget with cost by trade, material quantities and a rough timeline.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/construction-cost-estimator/">Open live app</a></div></div>
+    <div class="card"><h3>economics-toolkit</h3><p class="meta">Economics · Live game</p>Run the Economy: play finance minister for 20 quarters, set rates, tax and spending, face oil shocks and recessions, and try to keep voters happy. Daily challenge and ranks, plus calculators for real returns, PPP and CAGR.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/economics-toolkit/">Open live app</a></div></div>
+    <div class="card"><h3>market-mood-game</h3><p class="meta">Economics · Live game</p>Tracks the mood of the Nifty 50 and Nasdaq from daily closes, with two games: guess the mood and call tomorrow.<div class="row" style="margin-top:8px"><a href="https://soubhik-theallrounder.github.io/market-mood-game/">Play it live</a></div></div>
+    <div class="card"><h3>black-scholes-greeks</h3><p class="meta">Finance · Python</p>Option prices, Greeks and implied volatility, checked against numerical derivatives.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>bond-pricing-toolkit</h3><p class="meta">Finance · Python</p>Bond price, yield, duration and convexity, with the duration plus convexity price estimate.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>rental-yield-screener</h3><p class="meta">Real estate · Python</p>Ranks rental listings by gross and net yield and price to rent from a simple CSV.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>concrete-quantity-calculator</h3><p class="meta">Construction · Python</p>Cement, sand and aggregate quantities for nominal mix concrete.<span class="req">Code available on request</span></div>
+    <div class="card"><h3>personal-inflation-calculator</h3><p class="meta">Economics · Python</p>Your own inflation rate from what you actually spend on, and whether a raise beats it.<span class="req">Code available on request</span></div>
   </div>
 
   <h2><img src="icon-paper.svg" alt="">IEEE publications</h2>
