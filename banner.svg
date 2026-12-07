@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5fd1"/><stop offset="1" stop-color="#6a4fd6"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <radialGradient id="r" cx=".8" cy=".2" r=".7"><stop offset="0" stop-color="#ffffff" stop-opacity=".25"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
 </defs>
 <rect width="1200" height="220" fill="url(#g)"/><rect width="1200" height="220" fill="url(#r)"/>
+<rect y="0" width="300" height="220" fill="url(#sw)"><animate attributeName="x" from="-320" to="1220" dur="6s" repeatCount="indefinite"/></rect>
 <g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1.4" stroke-dasharray="10 14">
 <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3.5s" repeatCount="indefinite"/>
 <path d="M0 150 C200 90 380 190 600 130 S1000 70 1200 120"/>
@@ -16,6 +18,8 @@
 <circle cx="1010" cy="58" r="3" fill-opacity=".5"/><circle cx="1110" cy="120" r="4" fill-opacity=".6"/>
 </g>
 <g fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="1">
-<path d="M170 62L290 118L410 48L560 96L720 40L860 104L1010 58L1110 120"/>
+<path id="zz" d="M170 62L290 118L410 48L560 96L720 40L860 104L1010 58L1110 120"/>
 </g>
+<circle r="5" fill="#fff" fill-opacity=".95"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#zz"/></animateMotion></circle>
+<circle r="12" fill="#fff" fill-opacity=".15"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#zz"/></animateMotion></circle>
 </svg>
